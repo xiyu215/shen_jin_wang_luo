@@ -1,5 +1,7 @@
 # 猫狗图像二分类 CNN（PyTorch）
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 基于 PyTorch 构建的轻量级卷积神经网络，用于对 `PetImages` 数据集中的猫（`Cat`）和狗（`Dog`）图片进行二分类训练与单张图片推理。
 
 ## 目录结构
